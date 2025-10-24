@@ -1,6 +1,7 @@
 import { updateStats, createTodoItem } from "./lib/todo.js";
 
 /* TODO import á allt viðeigandi úr ./lib/todo.js */
+console.log('halló frá scripts.js');
 /**
  * @param {HTMLElement} todolist
  */

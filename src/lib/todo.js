@@ -41,7 +41,14 @@ function removeTodoItem(item) {
  * @return {boolean} `true` if finished items are shown, `false` if hidden
  */
 function toggleFinished(todolist) {
-  /* TODO útfæra */
+  const finishedItems = todolist.querySelectorAll('.list li.finished');
+  const isCurrentlyShown = !finishedItems[0]?.classList.contains('hidden');
+  
+  finishedItems.forEach(item => {
+    item.classList.toggle('hidden');
+  });
+
+  return !isCurrentlyShown;
 }
 
 /**
@@ -50,7 +57,7 @@ function toggleFinished(todolist) {
  * @return {void}
  */
 function clearList(todolist) {
-  /* TODO útfæra */
+  console.log('hi frá createTodoItem', todolist);
 }
 
 /**
@@ -88,7 +95,7 @@ export function updateStats(todolist) {
  * @return {void}
  */
 export function createTodoItem(todolist, text) {
-  // console.log('hi frá createTodoItem', todolist, text)
+  /**console.log('hi frá createTodoItem', todolist, text)
 
   /*
 <li>
